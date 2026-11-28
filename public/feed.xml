@@ -4,15 +4,8 @@
     <title>CW Contest Radar</title>
     <link>https://mashu.github.io/cw-contest-radar/</link>
     <description>Upcoming CW contests with exchanges and rules.</description>
-    <lastBuildDate>Fri, 27 Nov 2026 16:45:31 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 15:37:56 GMT</lastBuildDate>
     <ttl>360</ttl>
-    <item>
-      <title>SST — 27 Nov 2000Z</title>
-      <link>https://mashu.github.io/cw-contest-radar/contests/sst/</link>
-      <guid isPermaLink="false">sst-20261127T200000Z</guid>
-      <pubDate>Fri, 27 Nov 2026 20:00:00 GMT</pubDate>
-      <description>K1USN Slow Speed Test. You send: MATEUSZ POL. Slow speed (keep it 20 wpm or under). Send name + your state/province/country. As DX you send name + country. Bands: 160, 80, 40, 20, 15, 10m. Rules: http://www.k1usn.com/sst.html</description>
-    </item>
     <item>
       <title>CQWW — 28 Nov 0000Z</title>
       <link>https://mashu.github.io/cw-contest-radar/contests/cqww/</link>
@@ -1055,6 +1048,13 @@
       <guid isPermaLink="false">sst-20270129T200000Z</guid>
       <pubDate>Fri, 29 Jan 2027 20:00:00 GMT</pubDate>
       <description>K1USN Slow Speed Test. You send: MATEUSZ POL. Slow speed (keep it 20 wpm or under). Send name + your state/province/country. As DX you send name + country. Bands: 160, 80, 40, 20, 15, 10m. Rules: http://www.k1usn.com/sst.html</description>
+    </item>
+    <item>
+      <title>CQ 160 — 29 Jan 2200Z</title>
+      <link>https://mashu.github.io/cw-contest-radar/contests/cq160/</link>
+      <guid isPermaLink="false">cq160-20270129T220000Z</guid>
+      <pubDate>Fri, 29 Jan 2027 22:00:00 GMT</pubDate>
+      <description>CQ 160-Meter Contest, CW. You send: 599 15. As DX you send RST + CQ zone. W/VE stations send RST + state or province. Bands: 160m. Rules: https://www.cq160.com/rules.htm</description>
     </item>
   </channel>
 </rss>
