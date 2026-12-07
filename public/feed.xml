@@ -4,36 +4,8 @@
     <title>CW Contest Radar</title>
     <link>https://mashu.github.io/cw-contest-radar/</link>
     <description>Upcoming CW contests with exchanges and rules.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 15:44:58 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 19:47:56 GMT</lastBuildDate>
     <ttl>360</ttl>
-    <item>
-      <title>ARRL 160 — 4 Dec 2200Z</title>
-      <link>https://mashu.github.io/cw-contest-radar/contests/arrl160/</link>
-      <guid isPermaLink="false">arrl160-20261204T220000Z</guid>
-      <pubDate>Fri, 04 Dec 2026 22:00:00 GMT</pubDate>
-      <description>ARRL 160-Meter Contest. You send: 599. As DX you send RST only. W/VE stations add their ARRL/RAC section. Bands: 160m. Rules: http://www.arrl.org/160-meter</description>
-    </item>
-    <item>
-      <title>SST — 7 Dec 0000Z</title>
-      <link>https://mashu.github.io/cw-contest-radar/contests/sst/</link>
-      <guid isPermaLink="false">sst-20261207T000000Z</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description>K1USN Slow Speed Test. You send: MATEUSZ POL. Slow speed (keep it 20 wpm or under). Send name + your state/province/country. As DX you send name + country. Bands: 160, 80, 40, 20, 15, 10m. Rules: http://www.k1usn.com/sst.html</description>
-    </item>
-    <item>
-      <title>MST — 7 Dec 1300Z</title>
-      <link>https://mashu.github.io/cw-contest-radar/contests/mst/</link>
-      <guid isPermaLink="false">mst-20261207T130000Z</guid>
-      <pubDate>Mon, 07 Dec 2026 13:00:00 GMT</pubDate>
-      <description>ICWC Medium Speed Test. You send: MATEUSZ 001. Send name + serial number, starting at 001 and counting up across the session. Bands: 80, 40, 20m. Rules: https://icwc.uk/mst.html</description>
-    </item>
-    <item>
-      <title>MWC — 7 Dec 1630Z</title>
-      <link>https://mashu.github.io/cw-contest-radar/contests/mwc/</link>
-      <guid isPermaLink="false">mwc-20261207T163000Z</guid>
-      <pubDate>Mon, 07 Dec 2026 16:30:00 GMT</pubDate>
-      <description>OK1WC Memorial (MWC). You send: 599 001. Send RST + serial. The multiplier is the last letter of each worked station's suffix. Bands: 40, 80m. Rules: https://memorial-ok1wc.cz/index.php?page=rules2l</description>
-    </item>
     <item>
       <title>MST — 7 Dec 1900Z</title>
       <link>https://mashu.github.io/cw-contest-radar/contests/mst/</link>
@@ -1055,6 +1027,34 @@
       <guid isPermaLink="false">sst-20270208T000000Z</guid>
       <pubDate>Mon, 08 Feb 2027 00:00:00 GMT</pubDate>
       <description>K1USN Slow Speed Test. You send: MATEUSZ POL. Slow speed (keep it 20 wpm or under). Send name + your state/province/country. As DX you send name + country. Bands: 160, 80, 40, 20, 15, 10m. Rules: http://www.k1usn.com/sst.html</description>
+    </item>
+    <item>
+      <title>MST — 8 Feb 1300Z</title>
+      <link>https://mashu.github.io/cw-contest-radar/contests/mst/</link>
+      <guid isPermaLink="false">mst-20270208T130000Z</guid>
+      <pubDate>Mon, 08 Feb 2027 13:00:00 GMT</pubDate>
+      <description>ICWC Medium Speed Test. You send: MATEUSZ 001. Send name + serial number, starting at 001 and counting up across the session. Bands: 80, 40, 20m. Rules: https://icwc.uk/mst.html</description>
+    </item>
+    <item>
+      <title>MWC — 8 Feb 1630Z</title>
+      <link>https://mashu.github.io/cw-contest-radar/contests/mwc/</link>
+      <guid isPermaLink="false">mwc-20270208T163000Z</guid>
+      <pubDate>Mon, 08 Feb 2027 16:30:00 GMT</pubDate>
+      <description>OK1WC Memorial (MWC). You send: 599 001. Send RST + serial. The multiplier is the last letter of each worked station's suffix. Bands: 40, 80m. Rules: https://memorial-ok1wc.cz/index.php?page=rules2l</description>
+    </item>
+    <item>
+      <title>MST — 8 Feb 1900Z</title>
+      <link>https://mashu.github.io/cw-contest-radar/contests/mst/</link>
+      <guid isPermaLink="false">mst-20270208T190000Z</guid>
+      <pubDate>Mon, 08 Feb 2027 19:00:00 GMT</pubDate>
+      <description>ICWC Medium Speed Test. You send: MATEUSZ 001. Send name + serial number, starting at 001 and counting up across the session. Bands: 80, 40, 20m. Rules: https://icwc.uk/mst.html</description>
+    </item>
+    <item>
+      <title>MWC — 8 Feb 1900Z</title>
+      <link>https://mashu.github.io/cw-contest-radar/contests/mwc/</link>
+      <guid isPermaLink="false">mwc-20270208T190000Z</guid>
+      <pubDate>Mon, 08 Feb 2027 19:00:00 GMT</pubDate>
+      <description>OK1WC Memorial (MWC). You send: 599 001. Send RST + serial. The multiplier is the last letter of each worked station's suffix. Bands: 80m. Rules: https://memorial-ok1wc.cz/index.php?page=rules2l</description>
     </item>
   </channel>
 </rss>
