@@ -4,22 +4,8 @@
     <title>CW Contest Radar</title>
     <link>https://mashu.github.io/cw-contest-radar/</link>
     <description>Upcoming CW contests with exchanges and rules.</description>
-    <lastBuildDate>Tue, 15 Dec 2026 01:59:09 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:25:41 GMT</lastBuildDate>
     <ttl>360</ttl>
-    <item>
-      <title>MST — 15 Dec 0300Z</title>
-      <link>https://mashu.github.io/cw-contest-radar/contests/mst/</link>
-      <guid isPermaLink="false">mst-20261215T030000Z</guid>
-      <pubDate>Tue, 15 Dec 2026 03:00:00 GMT</pubDate>
-      <description>ICWC Medium Speed Test. You send: MATEUSZ 001. Send name + serial number, starting at 001 and counting up across the session. Bands: 80, 40, 20m. Rules: https://icwc.uk/mst.html</description>
-    </item>
-    <item>
-      <title>TTC — 15 Dec 1930Z</title>
-      <link>https://mashu.github.io/cw-contest-radar/contests/ttc/</link>
-      <guid isPermaLink="false">ttc-20261215T193000Z</guid>
-      <pubDate>Tue, 15 Dec 2026 19:30:00 GMT</pubDate>
-      <description>Tuesday's Telegraphy Contest. You send: 599 001. Send RST + serial. Same station may be worked again each 15-minute period (4 periods per hour). Bands: 80, 40m. Rules: https://spcwc.pl/ttc/rules/en</description>
-    </item>
     <item>
       <title>AWT — 16 Dec 1145Z</title>
       <link>https://mashu.github.io/cw-contest-radar/contests/awt/</link>
@@ -1055,6 +1041,20 @@
       <guid isPermaLink="false">ttc-20270216T193000Z</guid>
       <pubDate>Tue, 16 Feb 2027 19:30:00 GMT</pubDate>
       <description>Tuesday's Telegraphy Contest. You send: 599 001. Send RST + serial. Same station may be worked again each 15-minute period (4 periods per hour). Bands: 80, 40m. Rules: https://spcwc.pl/ttc/rules/en</description>
+    </item>
+    <item>
+      <title>AWT — 17 Feb 1145Z</title>
+      <link>https://mashu.github.io/cw-contest-radar/contests/awt/</link>
+      <guid isPermaLink="false">awt-20270217T114500Z</guid>
+      <pubDate>Wed, 17 Feb 2027 11:45:00 GMT</pubDate>
+      <description>A1Club AWT. You send: 599 MATEUSZ. Send RST + your CW name (handle). First 15 minutes are QRS (≤15 wpm). Bands: 160, 80, 40, 20, 15, 10m. Rules: https://a1club.org/contest/awt/</description>
+    </item>
+    <item>
+      <title>CWT — 17 Feb 1300Z</title>
+      <link>https://mashu.github.io/cw-contest-radar/contests/cwt/</link>
+      <guid isPermaLink="false">cwt-20270217T130000Z</guid>
+      <pubDate>Wed, 17 Feb 2027 13:00:00 GMT</pubDate>
+      <description>CWops Mini-CWT Test. You send: MATEUSZ SO. No RST. CWops members send name + member number; you send name + your prefix/country. It runs fast, but ops will slow to your speed if you call slower. Bands: 80, 40, 20, 15, 10m. Rules: https://cwops.org/cwops-tests/</description>
     </item>
   </channel>
 </rss>
