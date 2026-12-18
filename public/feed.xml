@@ -4,15 +4,8 @@
     <title>CW Contest Radar</title>
     <link>https://mashu.github.io/cw-contest-radar/</link>
     <description>Upcoming CW contests with exchanges and rules.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 13:18:56 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:55:25 GMT</lastBuildDate>
     <ttl>360</ttl>
-    <item>
-      <title>NS — 18 Dec 0230Z</title>
-      <link>https://mashu.github.io/cw-contest-radar/contests/nccc/</link>
-      <guid isPermaLink="false">nccc-20261218T023000Z</guid>
-      <pubDate>Fri, 18 Dec 2026 02:30:00 GMT</pubDate>
-      <description>NCCC Sprint. You send: 001 MATEUSZ R. Send serial + name + QTH (state/province/country). Very short 30-minute sprint. Bands: 160, 80, 40, 20, 15, 10m. Rules: https://ncccsprint.com/</description>
-    </item>
     <item>
       <title>SST — 18 Dec 2000Z</title>
       <link>https://mashu.github.io/cw-contest-radar/contests/sst/</link>
@@ -1055,6 +1048,13 @@
       <guid isPermaLink="false">sst-20270219T200000Z</guid>
       <pubDate>Fri, 19 Feb 2027 20:00:00 GMT</pubDate>
       <description>K1USN Slow Speed Test. You send: MATEUSZ POL. Slow speed (keep it 20 wpm or under). Send name + your state/province/country. As DX you send name + country. Bands: 160, 80, 40, 20, 15, 10m. Rules: http://www.k1usn.com/sst.html</description>
+    </item>
+    <item>
+      <title>ARRL DX — 20 Feb 0000Z</title>
+      <link>https://mashu.github.io/cw-contest-radar/contests/arrldx/</link>
+      <guid isPermaLink="false">arrldx-20270220T000000Z</guid>
+      <pubDate>Sat, 20 Feb 2027 00:00:00 GMT</pubDate>
+      <description>ARRL International DX Contest, CW. You send: 599 100. As DX you send RST + your power in watts. W/VE stations send RST + their state or province. Bands: 160, 80, 40, 20, 15, 10m. Rules: http://www.arrl.org/arrl-dx</description>
     </item>
   </channel>
 </rss>
